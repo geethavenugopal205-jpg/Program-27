@@ -1,0 +1,7 @@
+class Solution:
+     def reverseString(self, s: str) -> str:
+        # Syntax: s[start:stop:step]
+        # Leaving start and stop empty and setting step to -1 reverses the string
+        return s[::-1]
+        # Program-27
+Program 27
